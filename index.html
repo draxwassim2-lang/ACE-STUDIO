@@ -31,7 +31,7 @@
     </script>
     <style>
         /* خطوط مخصصة وتأثيرات توهج نيون */
-        @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800;900&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Cairo:wght=300;400;600;700;800;900&display=swap');
         body {
             font-family: 'Cairo', sans-serif;
             background-color: #05090c;
@@ -60,11 +60,12 @@
     <nav class="fixed top-0 left-0 right-0 z-50 bg-brand-dark/95 backdrop-blur-md border-b border-brand-teal/20 transition-all duration-300">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex items-center justify-between h-20">
-                <!-- الشعار والاسم (بدون صور، فقط لوغو نيون فخم بالأيقونات) -->
+                <!-- الشعار والاسم (تمت إضافة صورة السيرفر هنا بجانب الاسم مباشرة) -->
                 <div class="flex items-center gap-3">
-                    <div class="h-12 w-12 rounded-full border border-brand-teal/50 shadow-neon flex items-center justify-center bg-brand-card">
-                        <i data-lucide="sword" class="w-6 h-6 text-brand-teal animate-pulse"></i>
-                    </div>
+                    <img src="60d6f0d405255e392d39b2d0fbf860ba.webp" 
+                         onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=120&q=80';" 
+                         alt="Ace Logo" 
+                         class="h-12 w-12 rounded-full border border-brand-teal/50 shadow-neon object-cover">
                     <span class="text-xl sm:text-2xl font-black tracking-wider text-white">
                         ACE <span class="text-brand-teal neon-text-glow">STUDIO</span>
                     </span>
@@ -110,7 +111,7 @@
         </div>
     </nav>
 
-    <!-- القسم الرئيسي البطل (Hero Section) - تم إزالة الصور وجعلها فخمة ومظلمة بتأثيرات النيون -->
+    <!-- القسم الرئيسي البطل (Hero Section) - يحتوي على الشعار المضيء في المنتصف -->
     <section id="home" class="relative min-h-screen flex items-center justify-center pt-20 overflow-hidden bg-brand-dark">
         <!-- طبقات نيون فخمة بديلة للصور -->
         <div class="absolute inset-0 z-0 opacity-40">
@@ -120,9 +121,13 @@
 
         <!-- المحتوى والرسالة الترحيبية -->
         <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center pt-12">
-            <!-- الشعار التعبيري بالأيقونة النيون -->
-            <div class="inline-flex mb-6 h-24 w-24 rounded-full border-2 border-brand-teal/60 bg-brand-card shadow-neon-strong items-center justify-center">
-                <i data-lucide="swords" class="w-12 h-12 text-brand-teal"></i>
+            <!-- الشعار التعبيري بالأيقونة وصورة السيرفر المضافة في الأعلى بشكل مضيء وفخم -->
+            <div class="inline-block mb-6 relative group">
+                <div class="absolute -inset-1 rounded-full bg-gradient-to-r from-brand-teal to-brand-accent opacity-75 blur group-hover:opacity-100 transition duration-1000 group-hover:duration-200"></div>
+                <img src="60d6f0d405255e392d39b2d0fbf860ba.webp" 
+                     onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=300&q=80';" 
+                     alt="Ace Fights Spade Logo" 
+                     class="relative h-32 w-32 rounded-full border-2 border-brand-teal shadow-neon-strong object-cover mx-auto">
             </div>
 
             <!-- العنوان الرئيسي المحدث -->
@@ -133,7 +138,7 @@
                 احنا ستوديو روبلوكس نقدم مابات ممتعة وواقعية وتنظيم عالي.
             </p>
             <p class="text-md sm:text-lg text-gray-400 max-w-2xl mx-auto mb-10 leading-relaxed">
-                هدفنا بسيط: نسوي مابات روبلوكس جبارة، بدون لاق، مع أنظمة قتالية واقعية وسيارات وشوارع تفاعلية تخليك تعيش الجو مع خويانك.
+                هدفنا بسيط: نسوي مابات روبلوكس جبارة، بدون لاق، مع أنظمة قتالية واقعية وشوارع تفاعلية تخليك تعيش الجو مع خويانك.
             </p>
 
             <!-- أزرار الإجراءات السريعة -->
@@ -173,11 +178,11 @@
                 <div class="bg-brand-card p-8 rounded-2xl border border-brand-teal/10 hover:border-brand-teal/50 transition-all duration-300 hover:-translate-y-2 group relative overflow-hidden">
                     <div class="absolute top-0 left-0 w-2 h-full bg-brand-teal opacity-0 group-hover:opacity-100 transition-all duration-300"></div>
                     <div class="w-14 h-14 rounded-xl bg-brand-teal/10 flex items-center justify-center text-brand-teal mb-6 group-hover:bg-brand-teal group-hover:text-brand-dark transition-all duration-300">
-                        <i data-lucide="check-circle" class="w-8 h-8"></i>
+                        <i data-lucide="activity" class="w-8 h-8"></i>
                     </div>
                     <h3 class="text-2xl font-bold text-white mb-3">واقعية واهتمام بالتفاصيل</h3>
                     <p class="text-gray-400 leading-relaxed">
-                        نهتم جداً بفيزيائيات الحركة، تصميم الأسلحة، والسيارات عشان تحس إنك في قيم حقيقي وواقعي مو مجرد ماب عادي.
+                        نهتم جداً بفيزيائيات الحركة، وتصميم الأسلحة، عشان تحس إنك في قيم حقيقي وواقعي مو مجرد ماب عادي.
                     </p>
                 </div>
 
@@ -251,19 +256,13 @@
                                 ماب فايتات بنظام اسلحة مميز واحترافي وماب ممتع يجمع بين رول بلاي وفايتات وقتالات ممتعه بس.
                             </p>
 
-                            <!-- قائمة مميزات الماب بجانب البنر -->
+                            <!-- قائمة مميزات الماب بجانب البنر (تم إزالة وزنيات السيارات) -->
                             <div class="space-y-4 mb-8">
                                 <div class="flex items-center gap-3">
                                     <span class="w-6 h-6 rounded-full bg-brand-teal/20 flex items-center justify-center text-brand-teal">
                                         <i data-lucide="shield" class="w-4 h-4"></i>
                                     </span>
                                     <span class="text-gray-300 font-medium">سستم أسلحة متطور واحترافي 100%.</span>
-                                </div>
-                                <div class="flex items-center gap-3">
-                                    <span class="w-6 h-6 rounded-full bg-brand-teal/20 flex items-center justify-center text-brand-teal">
-                                        <i data-lucide="car" class="w-4 h-4"></i>
-                                    </span>
-                                    <span class="text-gray-300 font-medium">وزنيات سيارات ممتازة لتسهيل المطاردات والهجولة.</span>
                                 </div>
                                 <div class="flex items-center gap-3">
                                     <span class="w-6 h-6 rounded-full bg-brand-teal/20 flex items-center justify-center text-brand-teal">
@@ -276,7 +275,7 @@
 
                         <!-- أزرار التفاعل الخاصة بالماب -->
                         <div class="flex flex-col sm:flex-row gap-4">
-                            <a href="https://discord.gg/B4ZsWKT56b" target="_blank" class="flex-1 py-4 px-6 bg-brand-teal text-brand-dark font-black rounded-xl text-center shadow-neon hover:shadow-neon-strong hover:scale-[1.02] transition-all duration-300 flex items-center justify-center gap-2">
+                            <a href="https://www.roblox.com/games/124361582322343/Ace-Fighting" target="_blank" class="flex-1 py-4 px-6 bg-brand-teal text-brand-dark font-black rounded-xl text-center shadow-neon hover:shadow-neon-strong hover:scale-[1.02] transition-all duration-300 flex items-center justify-center gap-2">
                                 <i data-lucide="play-circle" class="w-5 h-5"></i>
                                 ادخل العب معنا
                             </a>
@@ -298,7 +297,7 @@
                 <!-- شريط زخرفي نيون علوي -->
                 <div class="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-brand-teal via-brand-accent to-brand-teal"></div>
 
-                <!-- دمج شعار الديسكورد بالأيقونات الفخمة بدلاً من الصور -->
+                <!-- دمج شعار الديسكورد بالأيقونات الفخمة والنيون الحصرية (تم إزالة صورة الشعار المكرر هنا) -->
                 <div class="flex justify-center items-center gap-6 mb-8">
                     <!-- لوجو نيون فخم بديل للصور -->
                     <div class="h-24 w-24 rounded-full border-2 border-brand-teal/60 bg-brand-dark flex items-center justify-center shadow-neon">
@@ -361,7 +360,7 @@
     <footer class="bg-brand-card border-t border-brand-teal/20 text-gray-400 py-12">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex flex-col md:flex-row items-center justify-between gap-6 mb-8">
-                <!-- لوجو التذييل -->
+                <!-- لوجو التذييل (تمت إزالة صورة السيرفر هنا واستبدالها بأيقونة احترافية لعدم التكرار) -->
                 <div class="flex items-center gap-3">
                     <div class="h-10 w-10 rounded-full border border-brand-teal/40 bg-brand-dark flex items-center justify-center">
                         <i data-lucide="swords" class="w-5 h-5 text-brand-teal"></i>
